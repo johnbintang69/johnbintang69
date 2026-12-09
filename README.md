@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=24&duration=3000&pause=1000&color=374151&center=true&vCenter=true&width=600&lines=Hi%2C+I%27m+John+Bintang;IT+Business+Systems+Support+Intern+at+TMAI;Full-Stack+Developer;GitHub+Student+Developer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=24&duration=3000&pause=1000&color=374151&center=true&vCenter=true&width=600&lines=Hi%2C+I%27m+John+Bintang;IT+Business+Systems+Analyst+Intern+at+TMAI;Full-Stack+Developer;GitHub+Student+Developer" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -13,14 +13,14 @@
 
 ## About Me
 
-IT & Business Systems Support Intern at **PT Trina Mas Agra Indonesia (TMAI)** since November 2026.  
-Building enterprise IT inventory systems, ETL data pipelines, database administration, and DJBC customs compliance reporting in a manufacturing environment.
+IT **Business Analyst & Systems Intern** at **PT Trina Mas Agra Indonesia (TMAI)** since November 2026.  
+Analyzing business needs, mapping processes, producing technical documentation, and ensuring customs compliance (DJBC/Kawasan Ekonomi Khusus) for IT inventory systems. Performing data quality validation, master data enrichment (PIB/PEB), and running ETL pipelines to support cross-system data integration. Conducting database recovery and data integrity testing.
 
 **Current Focus**
-- Enterprise IT Inventory Systems
-- ETL Data Pipelines
-- Database Administration
-- DJBC Customs Compliance Reporting
+- Business process mapping & requirements gathering for IT inventory
+- Data validation, master data management (PIB/PEB), and ETL pipeline testing
+- Database recovery & integrity verification
+- DJBC customs compliance reporting support
 
 **Background**
 - GitHub Student Developer
@@ -33,15 +33,11 @@ Building enterprise IT inventory systems, ETL data pipelines, database administr
 
 | Category | Tools & Technologies |
 |----------|---------------------|
-| **IT Operations** | GLPI, ITIL Helpdesk, Asset Lifecycle, License Management |
-| **Enterprise Systems** | DJBC Integration, ERP Modules, Internal Business Systems |
-| **ETL & Data Pipelines** | Python, Apache Airflow, dbt, SQLAlchemy, Pandas, Spark |
-| **Database** | PostgreSQL, MySQL, Schema Design, Migration, Optimization |
-| **System Admin** | Linux (Ubuntu/Debian), SSH, Cron, systemd, Log Management |
-| **Development** | Python, JavaScript/TypeScript, Node.js, React, Next.js |
-| **ML / Data** | scikit-learn, pandas, NumPy, Model Deployment, Stacking Ensemble |
+| **Business Analysis & Compliance** | DJBC Customs Compliance (IT Inventory), Business Process Mapping, Requirement & Technical Documentation, Data Validation & Master Data Management (PIB/PEB) |
+| **Database** | PostgreSQL, MySQL, Schema Design, Migration, Optimization, Recovery & Integrity Testing |
+| **Development** | Python, JavaScript/TypeScript, Node.js, React, Next.js, SQLAlchemy |
+| **ETL & Data Pipelines** | Python, Pandas, SQLAlchemy, Custom ETL Scripts, CSV/JSON Transformations |
 | **Version Control** | Git, GitHub Actions, Conventional Commits |
-| **Monitoring** | Grafana, Prometheus, Uptime Kuma, Custom Scripts |
 
 ---
 
@@ -67,21 +63,31 @@ Building enterprise IT inventory systems, ETL data pipelines, database administr
 
 ---
 
+## Individual Projects
+
+### BKU Automation — *Customs Journal Automation*
+**Stack:** Python, Pandas, OpenPyXL, SQL, Custom Scripts, DJBC Format Compliance  
+**Scope:** Automated transformation of DJBC ARKAS export data into Indonesian Customs Financial Statements (BKU) format  
+**Highlights:** Extract & transform ARKAS CSV/Excel → generate compliant BKU Excel; reduces manual data entry and eliminates transcription errors for customs reporting  
+[Repository](https://github.com/johnbintang69/bku-automation)
+
+---
+
 ## Learning Journey
 
 | Year | Milestone |
 |------|-----------|
-| 2026 | IT & Business Systems Support Intern at TMAI (Enterprise IT Inventory, ETL Pipelines, DB Admin, DJBC Compliance) |
+| 2026 | IT Business Analyst & Systems Intern at TMAI (Business process mapping, ETL validation, DB recovery, DJBC compliance support) |
 | 2026 | GitHub Student Developer — Access to Pro, Copilot, Codespaces |
 | 2025 | Built Valorant ML (Stacking Classifier, 75.72% accuracy) |
 | 2024 | Full-Stack projects: Dispora Semarang, Ticketing App |
 | 2023 | Started Computer Science degree |
 
 **Currently Learning**
-- Advanced PostgreSQL (partitioning, replication, performance tuning)
-- Kubernetes basics for internal tool deployment
-- ITIL 4 Foundation certification
-- DJBC electronic customs integration patterns
+- Advanced PostgreSQL (partitioning, replication, performance tuning, recovery)
+- Data modeling & dimensional modeling for warehousing
+- DJBC electronic customs integration patterns & PIB/PEB attribute standards
+- Business requirements documentation & process modeling (BPMN / Use Cases)
 
 ---
 
@@ -100,10 +106,11 @@ Building enterprise IT inventory systems, ETL data pipelines, database administr
 
 ## Currently Working On
 
-- Internal dashboard for GLPI asset tracking automation
-- DJBC compliance report generator (scheduled cron + PDF export)
-- ERP module for inventory reconciliation across warehouses
-- Personal: Contributing to open-source IT operations tooling
+- Internal dashboard for IT inventory tracking & data validation framework
+- DJBC compliance report generator (data quality checks + PIB/PEB attribute validation)
+- ERP module inventory reconciliation — supporting ETL validation & master data integrity
+- BKU automation: finalizing data mapping from ARKAS → BKU Excel format; optimizing ETL scripts for customs financial reporting
+- Personal: Contributing to open-source data pipeline tooling
 
 ---
 
